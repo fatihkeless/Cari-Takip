@@ -1,0 +1,58 @@
+require Pod::Executable.execute_command('node', ['-p',
+  'require.resolve(
+    "react-native/scripts/react_native_pods.rb",
+    {paths: [process.argv[1]]},
+  )', __dir__]).strip
+
+platform :ios, '15.4'
+use_frameworks! :linkage => :static # Hermes için statik framework önerilir
+prepare_react_native_project!
+
+
+# react-native-permissions setup
+def node_require(script)
+  # Resolve script with node to allow for hoisting
+  require Pod::Executable.execute_command('node', ['-p',
+    "require.resolve(
+      '#{script}',
+      {paths: [process.argv[1]]},
+    )", __dir__]).strip
+end
+
+node_require('react-native/scripts/react_native_pods.rb')
+node_require('react-native-permissions/scripts/setup.rb')
+
+target 'caritakip' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :hermes_enabled => true
+  )
+
+  # react-native-permissions - sadece kullandığınız izinleri ekleyin
+  setup_permissions([
+    'Notifications',
+    # Diğer ihtiyacınız olan izinler:
+    # 'Camera',
+    # 'PhotoLibrary',
+  ])
+
+
+  # Pod’lar
+  pod 'RNIap', :path => '../node_modules/react-native-iap', :modular_headers => true
+  pod 'lottie-ios'
+
+   
+  post_install do |installer|
+    react_native_post_install(installer, config[:reactNativePath])
+    
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.4'
+        config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
+        config.build_settings['DEBUG_INFORMATION_FORMAT'] = 'dwarf-with-dsym'
+      end
+    end
+  end
+end

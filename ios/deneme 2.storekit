@@ -1,0 +1,380 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "C14EBE85",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "6.99",
+      "familyShareable" : false,
+      "internalID" : "6753960392",
+      "localizations" : [
+        {
+          "description" : "Up to 100 accounts per limit.",
+          "displayName" : "+100 Customer account",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 100 cari hesap tanımlanır.",
+          "displayName" : " +100 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.g.100",
+      "referenceName" : "+100 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "34.99",
+      "familyShareable" : false,
+      "internalID" : "6753960479",
+      "localizations" : [
+        {
+          "description" : "Up to 1000 accounts per limit.",
+          "displayName" : "+1000 Customer account",
+          "locale" : "en_US"
+        },
+        {
+          "description" : " Mevcut limitinize 1000 cari hesap tanımlanır.",
+          "displayName" : " +1000 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.g.1000",
+      "referenceName" : "+1000 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "12.99",
+      "familyShareable" : false,
+      "internalID" : "6753960697",
+      "localizations" : [
+        {
+          "description" : "Up to 250 accounts per limit.",
+          "displayName" : "+250 Customer account",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 250 cari hesap tanımlanır.",
+          "displayName" : "+250 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.g.250",
+      "referenceName" : "+250 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "19.99",
+      "familyShareable" : false,
+      "internalID" : "6753960645",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 500 cari hesap tanımlanır.",
+          "displayName" : "+500 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : " Up to 500 accounts per limit.",
+          "displayName" : " +500 Customer account",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.g.500",
+      "referenceName" : "+500 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "129.99",
+      "familyShareable" : false,
+      "internalID" : "6753960615",
+      "localizations" : [
+        {
+          "description" : " Up to 5000 accounts per limit.",
+          "displayName" : "+5000 Customer account",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 5000 cari hesap ile daha başlarsınız.",
+          "displayName" : " +5000 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.g.5000",
+      "referenceName" : "+5000 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "5.29",
+      "familyShareable" : false,
+      "internalID" : "6753960500",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 100 cari hesap ile daha başlarsınız.",
+          "displayName" : "100 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : "Up to 100 discounted accounts per limit.",
+          "displayName" : "Extra 100 Discounted Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.i.100",
+      "referenceName" : "100 Cari Hesap İndirimli new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "6.99",
+      "familyShareable" : false,
+      "internalID" : "6753827323",
+      "localizations" : [
+        {
+          "description" : " Up to 100 accounts per limit.",
+          "displayName" : " Extra 100 Accounts",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 100 cari hesap ile daha başlarsınız.",
+          "displayName" : "100 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.p.g.100",
+      "referenceName" : "100 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "26.49",
+      "familyShareable" : false,
+      "internalID" : "6753960631",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 1000 cari hesap ile daha başlarsınız.",
+          "displayName" : "1000 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : "Up to 1000 discounted accounts per limit.",
+          "displayName" : "Extra 1000 Discounted Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.i.1000",
+      "referenceName" : "1000 Cari Hesap İndirimli new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "34.99",
+      "familyShareable" : false,
+      "internalID" : "6753829101",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 1000 cari hesap ile daha başlarsınız.",
+          "displayName" : "1000 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : " Up to 1000 accounts per limit.",
+          "displayName" : " Extra 1000 Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.g.1000",
+      "referenceName" : "1000 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.79",
+      "familyShareable" : false,
+      "internalID" : "6753960632",
+      "localizations" : [
+        {
+          "description" : "Up to 250 discounted accounts per limit.",
+          "displayName" : "Extra 250 Discounted Accounts",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 250 cari hesap ile daha başlarsınız.",
+          "displayName" : "250 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.p.i.250",
+      "referenceName" : "250 Cari Hesap İndirimli new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "12.99",
+      "familyShareable" : false,
+      "internalID" : "6753827836",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 250 cari hesap ile daha başlarsınız.",
+          "displayName" : "250 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : "Up to 250 accounts per limit.",
+          "displayName" : "Extra 250 Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.g.250",
+      "referenceName" : "250 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "14.99",
+      "familyShareable" : false,
+      "internalID" : "6753960508",
+      "localizations" : [
+        {
+          "description" : "Up to 500 discounted accounts per limit.",
+          "displayName" : "Extra 500 Discounted Accounts",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Mevcut limitinize 500 cari hesap ile daha başlarsınız.",
+          "displayName" : "500 Cari Hesap",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "cari.n.p.i.500",
+      "referenceName" : "500 Cari Hesap İndirimli new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "19.99",
+      "familyShareable" : false,
+      "internalID" : "6753829058",
+      "localizations" : [
+        {
+          "description" : " Mevcut limitinize 500 cari hesap ile daha başlarsınız.",
+          "displayName" : " 500 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : " Up to 500 accounts per limit.",
+          "displayName" : " Extra 500 Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.g.500",
+      "referenceName" : "500 Cari Hesap new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "97.99",
+      "familyShareable" : false,
+      "internalID" : "6753960727",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 5000 cari hesap ile daha başlarsınız.",
+          "displayName" : "5000 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : "Up to 5000 discounted accounts per limit.",
+          "displayName" : " Extra 5000 Discounted Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.i.5000",
+      "referenceName" : "5000 Cari Hesap İndirimli new",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "129.99",
+      "familyShareable" : false,
+      "internalID" : "6753827839",
+      "localizations" : [
+        {
+          "description" : "Mevcut limitinize 5000 cari hesap ile daha başlarsınız.",
+          "displayName" : " 5000 Cari Hesap",
+          "locale" : "tr"
+        },
+        {
+          "description" : " Up to 5000 accounts per limit.",
+          "displayName" : "Extra 5000 Accounts",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "cari.n.p.g.5000",
+      "referenceName" : "5000 Cari Hesap new",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6751607216",
+    "_developerTeamID" : "YQH2YA7NYF",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 782133695.39256501,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

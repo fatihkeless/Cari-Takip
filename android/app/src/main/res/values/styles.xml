@@ -1,0 +1,7 @@
+<resources>
+    <!-- Devre dışı bırakmak için bu temayı ekleyin -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Dark modu devre dışı bırakır -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
